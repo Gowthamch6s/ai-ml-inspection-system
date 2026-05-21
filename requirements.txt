@@ -1,0 +1,9 @@
+tensorflow
+opencv-python
+fastapi
+uvicorn
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib

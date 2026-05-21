@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+logs/uploads/
+logs/prediction_log.csv
+
+dataset/
+model/*.keras
+model/*.tflite
+
+.DS_Store
